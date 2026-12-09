@@ -27,7 +27,7 @@ as a single value. The same syntax applies to the [SystemView file recording opt
 
 The following [session options](https://pyocd.io/docs/options.html#rtt-and-systemview-options) are available to configure RTT and SystemView.
 
-### rtt session option
+### RTT session option
 
 On multicore targets, `pname` identifies the processor. An entry without `pname` applies to all processors,
 and processor-specific settings take precedence.
@@ -156,7 +156,7 @@ below maps the legacy options to their new settings, and the examples show both 
 | `-d <file>`, `--log-file <file>` | Set `mode: file` and `file-out: <file>` in the `channel` entry. |
 | No `--log-file` specified (defaults to console) | Set `mode: stdio` in the `channel` entry and set `-O stdio_mode=console`. |
 
-### Migration examples
+### Examples
 
 #### 1. Console I/O
 
